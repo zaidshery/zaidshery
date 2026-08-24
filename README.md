@@ -1,65 +1,152 @@
-<div align="center">
+<p align="center">
+  <img
+    src="./assets/profile/zaid-shery-console.webp"
+    width="100%"
+    alt="Zaid Shery — AI Full-Stack Developer. Building practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences."
+  />
+</p>
 
-# Zaid Shery
+<p align="center">
+  <a href="https://www.linkedin.com/in/zaidshery/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://zaidshery.hashnode.dev/about-zaid-shery">Writing</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/zaidshery_ai">X</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/zaidshery_ai/">Instagram</a>
+</p>
 
-### AI Full-Stack Developer
+## Capabilities
 
-I build practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences.
-
-[LinkedIn](https://www.linkedin.com/in/zaidshery/) · [Writing](https://zaidshery.hashnode.dev/about-zaid-shery) · [X](https://x.com/zaidshery_ai) · [Instagram](https://www.instagram.com/zaidshery_ai/)
-
-</div>
-
-## What I do
-
-I help businesses and product teams turn ideas into reliable digital products—from early planning and interface development to integrations, automation, testing, and deployment.
-
-My work focuses on clear user experiences, maintainable systems, and solutions that can grow beyond the first release.
-
-## Services
-
-- **AI applications and assistants** — intelligent workflows, AI-powered features, content tools, and custom business assistants.
-- **Full-stack web development** — responsive websites, SaaS products, dashboards, portals, APIs, and content-management systems.
-- **Mobile applications** — cross-platform products and API-connected mobile experiences with React Native and Expo.
-- **E-commerce solutions** — storefronts, product catalogues, checkout experiences, administration tools, and third-party integrations.
-- **Social and content platforms** — publishing systems, community features, social-media workflows, and multimedia experiences.
-- **Automation and integrations** — WhatsApp workflows, n8n automation, external APIs, notifications, and repetitive-process automation.
+<table>
+  <tr>
+    <td width="8%"><strong>01</strong></td>
+    <td width="32%"><strong>AI Applications &amp; Assistants</strong></td>
+    <td>Intelligent workflows, AI-powered features, content tools, and custom business assistants.</td>
+  </tr>
+  <tr>
+    <td><strong>02</strong></td>
+    <td><strong>Full-Stack Web Development</strong></td>
+    <td>Responsive websites, SaaS products, dashboards, portals, APIs, and content-management systems.</td>
+  </tr>
+  <tr>
+    <td><strong>03</strong></td>
+    <td><strong>Mobile Applications</strong></td>
+    <td>Cross-platform applications and API-connected experiences with React Native and Expo.</td>
+  </tr>
+  <tr>
+    <td><strong>04</strong></td>
+    <td><strong>E-Commerce Solutions</strong></td>
+    <td>Storefronts, product catalogues, checkout experiences, admin panels, and third-party integrations.</td>
+  </tr>
+  <tr>
+    <td><strong>05</strong></td>
+    <td><strong>Social &amp; Content Platforms</strong></td>
+    <td>Publishing systems, community features, real-time updates, media workflows, and engagement-focused products.</td>
+  </tr>
+  <tr>
+    <td><strong>06</strong></td>
+    <td><strong>Automation &amp; Integrations</strong></td>
+    <td>WhatsApp workflows, scheduled jobs, external APIs, notifications, and repetitive-process automation.</td>
+  </tr>
+</table>
 
 ## Selected work
 
-### [Lokswami Platform](https://github.com/zaidshery/lokswami-platform)
+<table>
+  <tr>
+    <td width="38%">
+      <a href="https://lokswami.com/">
+        <img src="./assets/profile/lokswami.webp" width="100%" alt="Lokswami Hindi news platform" />
+      </a>
+    </td>
+    <td width="62%">
+      <h3><a href="https://lokswami.com/">Lokswami Platform</a></h3>
+      <p>An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-powered features, and an Expo React Native mobile application.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, MongoDB, Tailwind CSS, REST API, Expo</p>
+      <p>
+        <a href="https://lokswami.com/">Live product</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/zaidshery/lokswami-platform">Source code</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-powered features, and an Expo React Native mobile application.
+<table>
+  <tr>
+    <td width="38%">
+      <a href="https://www.aluedge.net/">
+        <img src="./assets/profile/aluedge.webp" width="100%" alt="AluEdge fenestration solutions website" />
+      </a>
+    </td>
+    <td width="62%">
+      <h3><a href="https://www.aluedge.net/">AluEdge</a></h3>
+      <p>A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, Framer Motion</p>
+      <p>
+        <a href="https://www.aluedge.net/">Live website</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/zaidshery/aluedge-project-version-1">Source code</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-[Live product](https://lokswami.com) · [Source code](https://github.com/zaidshery/lokswami-platform)
+<table>
+  <tr>
+    <td width="38%">
+      <a href="https://chinarhills.com/">
+        <img src="./assets/profile/chinar-hills.webp" width="100%" alt="Chinar Hills premium township platform" />
+      </a>
+    </td>
+    <td width="62%">
+      <h3><a href="https://chinarhills.com/">Chinar Hills</a></h3>
+      <p>A premium real-estate platform for a 105.5-acre residential township near Indore, with plot discovery, location details, site-visit support, and enquiry flows.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, Leaflet, REST API</p>
+      <p>
+        <a href="https://chinarhills.com/">Live website</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/zaidshery/ChinarHills">Source code</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-### [Aluedge](https://github.com/zaidshery/aluedge-project-version-1)
+<p align="right">
+  <a href="https://github.com/zaidshery?tab=repositories">View more projects</a>
+</p>
 
-A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.
-
-[Live website](https://www.aluedge.net/) · [Source code](https://github.com/zaidshery/aluedge-project-version-1)
-
-### [Chinar Hills](https://github.com/zaidshery/ChinarHills)
-
-A premium real-estate platform for a 105.5-acre residential township near Indore, with plot discovery, location information, site-visit support, and enquiry flows.
-
-[Live website](https://chinarhills.com/) · [Source code](https://github.com/zaidshery/ChinarHills)
-
-[View more projects](https://github.com/zaidshery?tab=repositories)
-
-## Core stack
-
-`TypeScript` · `JavaScript` · `Next.js` · `React` · `React Native` · `Node.js` · `MongoDB` · `Tailwind CSS` · `REST APIs` · `GitHub Actions`
-
-## How I work
-
-- Start with the user problem and the business outcome.
-- Build responsive, maintainable, and accessible interfaces.
-- Keep integrations and deployment practical for the team operating them.
-- Document the important decisions so the product is easier to extend.
-
-## Let’s connect
-
-I’m open to discussing AI products, web and mobile development, e-commerce, social platforms, and workflow automation.
-
-The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/zaidshery/).
+<table>
+  <tr>
+    <td width="27%" valign="top">
+      <h3>Principles</h3>
+      <p>
+        User-first<br />
+        Accessible<br />
+        Maintainable<br />
+        Production-ready
+      </p>
+    </td>
+    <td width="43%" valign="top">
+      <h3>Core stack</h3>
+      <p>
+        <code>TypeScript</code>
+        <code>JavaScript</code>
+        <code>Next.js</code>
+        <code>React</code>
+        <code>React Native</code>
+        <code>Node.js</code>
+        <code>MongoDB</code>
+        <code>Tailwind CSS</code>
+        <code>REST APIs</code>
+        <code>GitHub Actions</code>
+      </p>
+    </td>
+    <td width="30%" valign="top">
+      <h3>Let’s connect</h3>
+      <p>Open to discussing AI products, web and mobile development, e-commerce, social platforms, and workflow automation.</p>
+      <p><a href="https://www.linkedin.com/in/zaidshery/"><strong>Connect on LinkedIn</strong></a></p>
+    </td>
+  </tr>
+</table>
