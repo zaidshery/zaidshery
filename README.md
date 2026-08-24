@@ -1,13 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile/zaid-shery-console-mobile.webp" />
-    <img
-      src="./assets/profile/zaid-shery-console.webp"
-      width="100%"
-      alt="Zaid Shery — AI Full-Stack Developer. Building practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences."
-    />
-  </picture>
-</p>
+<div align="center">
+  <h1>Zaid Shery</h1>
+  <h3>AI Full-Stack Developer</h3>
+  <p>I build practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences.</p>
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zaidshery/">LinkedIn</a>
