@@ -37,7 +37,13 @@ An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-
 
 A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.
 
-[Live website](https://aluedge-homepage.vercel.app) · [Source code](https://github.com/zaidshery/aluedge-project-version-1)
+[Live website](https://www.aluedge.net/) · [Source code](https://github.com/zaidshery/aluedge-project-version-1)
+
+### [Chinar Hills](https://github.com/zaidshery/ChinarHills)
+
+A premium real-estate platform for a 105.5-acre residential township near Indore, with plot discovery, location information, site-visit support, and enquiry flows.
+
+[Live website](https://chinarhills.com/) · [Source code](https://github.com/zaidshery/ChinarHills)
 
 [View more projects](https://github.com/zaidshery?tab=repositories)
 
