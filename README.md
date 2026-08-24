@@ -56,9 +56,11 @@
 
 ## Selected work
 
-<a href="https://lokswami.com/">
-  <img src="./assets/profile/lokswami.webp" width="100%" alt="Lokswami Hindi news platform" />
-</a>
+<p align="center">
+  <a href="https://lokswami.com/">
+    <img src="./assets/profile/lokswami.webp" width="720" alt="Lokswami Hindi news platform" />
+  </a>
+</p>
 
 ### [Lokswami Platform](https://lokswami.com/)
 
@@ -70,9 +72,11 @@ An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-
 
 <br />
 
-<a href="https://www.aluedge.net/">
-  <img src="./assets/profile/aluedge.webp" width="100%" alt="AluEdge fenestration solutions website" />
-</a>
+<p align="center">
+  <a href="https://www.aluedge.net/">
+    <img src="./assets/profile/aluedge.webp" width="720" alt="AluEdge fenestration solutions website" />
+  </a>
+</p>
 
 ### [AluEdge](https://www.aluedge.net/)
 
@@ -84,9 +88,11 @@ A responsive fenestration-solutions website focused on clear product communicati
 
 <br />
 
-<a href="https://chinarhills.com/">
-  <img src="./assets/profile/chinar-hills.webp" width="100%" alt="Chinar Hills premium township platform" />
-</a>
+<p align="center">
+  <a href="https://chinarhills.com/">
+    <img src="./assets/profile/chinar-hills.webp" width="720" alt="Chinar Hills premium township platform" />
+  </a>
+</p>
 
 ### [Chinar Hills](https://chinarhills.com/)
 
