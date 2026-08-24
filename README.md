@@ -56,12 +56,6 @@
 
 ## Selected work
 
-<p align="center">
-  <a href="https://lokswami.com/">
-    <img src="./assets/profile/lokswami.webp" width="720" alt="Lokswami Hindi news platform" />
-  </a>
-</p>
-
 ### [Lokswami Platform](https://lokswami.com/)
 
 An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-powered features, and an Expo React Native mobile application.
@@ -72,12 +66,6 @@ An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-
 
 <br />
 
-<p align="center">
-  <a href="https://www.aluedge.net/">
-    <img src="./assets/profile/aluedge.webp" width="720" alt="AluEdge fenestration solutions website" />
-  </a>
-</p>
-
 ### [AluEdge](https://www.aluedge.net/)
 
 A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.
@@ -87,12 +75,6 @@ A responsive fenestration-solutions website focused on clear product communicati
 [Live website](https://www.aluedge.net/) · [Source code](https://github.com/zaidshery/aluedge-project-version-1)
 
 <br />
-
-<p align="center">
-  <a href="https://chinarhills.com/">
-    <img src="./assets/profile/chinar-hills.webp" width="720" alt="Chinar Hills premium township platform" />
-  </a>
-</p>
 
 ### [Chinar Hills](https://chinarhills.com/)
 
