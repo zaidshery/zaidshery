@@ -1,9 +1,12 @@
 <p align="center">
-  <img
-    src="./assets/profile/zaid-shery-console.webp"
-    width="100%"
-    alt="Zaid Shery — AI Full-Stack Developer. Building practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences."
-  />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile/zaid-shery-console-mobile.webp" />
+    <img
+      src="./assets/profile/zaid-shery-console.webp"
+      width="100%"
+      alt="Zaid Shery — AI Full-Stack Developer. Building practical AI products, scalable web and mobile applications, business automation, social platforms, and e-commerce experiences."
+    />
+  </picture>
 </p>
 
 <p align="center">
@@ -53,100 +56,69 @@
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="38%">
-      <a href="https://lokswami.com/">
-        <img src="./assets/profile/lokswami.webp" width="100%" alt="Lokswami Hindi news platform" />
-      </a>
-    </td>
-    <td width="62%">
-      <h3><a href="https://lokswami.com/">Lokswami Platform</a></h3>
-      <p>An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-powered features, and an Expo React Native mobile application.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, MongoDB, Tailwind CSS, REST API, Expo</p>
-      <p>
-        <a href="https://lokswami.com/">Live product</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/zaidshery/lokswami-platform">Source code</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<a href="https://lokswami.com/">
+  <img src="./assets/profile/lokswami.webp" width="100%" alt="Lokswami Hindi news platform" />
+</a>
 
-<table>
-  <tr>
-    <td width="38%">
-      <a href="https://www.aluedge.net/">
-        <img src="./assets/profile/aluedge.webp" width="100%" alt="AluEdge fenestration solutions website" />
-      </a>
-    </td>
-    <td width="62%">
-      <h3><a href="https://www.aluedge.net/">AluEdge</a></h3>
-      <p>A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, Framer Motion</p>
-      <p>
-        <a href="https://www.aluedge.net/">Live website</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/zaidshery/aluedge-project-version-1">Source code</a>
-      </p>
-    </td>
-  </tr>
-</table>
+### [Lokswami Platform](https://lokswami.com/)
 
-<table>
-  <tr>
-    <td width="38%">
-      <a href="https://chinarhills.com/">
-        <img src="./assets/profile/chinar-hills.webp" width="100%" alt="Chinar Hills premium township platform" />
-      </a>
-    </td>
-    <td width="62%">
-      <h3><a href="https://chinarhills.com/">Chinar Hills</a></h3>
-      <p>A premium real-estate platform for a 105.5-acre residential township near Indore, with plot discovery, location details, site-visit support, and enquiry flows.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, Leaflet, REST API</p>
-      <p>
-        <a href="https://chinarhills.com/">Live website</a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/zaidshery/ChinarHills">Source code</a>
-      </p>
-    </td>
-  </tr>
-</table>
+An open-source Hindi news ecosystem with a Next.js newsroom CMS, public API, AI-powered features, and an Expo React Native mobile application.
+
+**Stack:** Next.js, TypeScript, MongoDB, Tailwind CSS, REST API, Expo
+
+[Live product](https://lokswami.com/) · [Source code](https://github.com/zaidshery/lokswami-platform)
+
+<br />
+
+<a href="https://www.aluedge.net/">
+  <img src="./assets/profile/aluedge.webp" width="100%" alt="AluEdge fenestration solutions website" />
+</a>
+
+### [AluEdge](https://www.aluedge.net/)
+
+A responsive fenestration-solutions website focused on clear product communication and polished browsing across devices.
+
+**Stack:** Next.js, TypeScript, Tailwind CSS, Framer Motion
+
+[Live website](https://www.aluedge.net/) · [Source code](https://github.com/zaidshery/aluedge-project-version-1)
+
+<br />
+
+<a href="https://chinarhills.com/">
+  <img src="./assets/profile/chinar-hills.webp" width="100%" alt="Chinar Hills premium township platform" />
+</a>
+
+### [Chinar Hills](https://chinarhills.com/)
+
+A premium real-estate platform for a 105.5-acre residential township near Indore, with plot discovery, location details, site-visit support, and enquiry flows.
+
+**Stack:** Next.js, TypeScript, Tailwind CSS, Leaflet, REST API
+
+[Live website](https://chinarhills.com/) · [Source code](https://github.com/zaidshery/ChinarHills)
 
 <p align="right">
   <a href="https://github.com/zaidshery?tab=repositories">View more projects</a>
 </p>
 
-<table>
-  <tr>
-    <td width="27%" valign="top">
-      <h3>Principles</h3>
-      <p>
-        User-first<br />
-        Accessible<br />
-        Maintainable<br />
-        Production-ready
-      </p>
-    </td>
-    <td width="43%" valign="top">
-      <h3>Core stack</h3>
-      <p>
-        <code>TypeScript</code>
-        <code>JavaScript</code>
-        <code>Next.js</code>
-        <code>React</code>
-        <code>React Native</code>
-        <code>Node.js</code>
-        <code>MongoDB</code>
-        <code>Tailwind CSS</code>
-        <code>REST APIs</code>
-        <code>GitHub Actions</code>
-      </p>
-    </td>
-    <td width="30%" valign="top">
-      <h3>Let’s connect</h3>
-      <p>Open to discussing AI products, web and mobile development, e-commerce, social platforms, and workflow automation.</p>
-      <p><a href="https://www.linkedin.com/in/zaidshery/"><strong>Connect on LinkedIn</strong></a></p>
-    </td>
-  </tr>
-</table>
+## Principles
+
+User-first · Accessible · Maintainable · Production-ready
+
+## Core stack
+
+<code>TypeScript</code>
+<code>JavaScript</code>
+<code>Next.js</code>
+<code>React</code>
+<code>React Native</code>
+<code>Node.js</code>
+<code>MongoDB</code>
+<code>Tailwind CSS</code>
+<code>REST APIs</code>
+<code>GitHub Actions</code>
+
+## Let’s connect
+
+Open to discussing AI products, web and mobile development, e-commerce, social platforms, and workflow automation.
+
+[**Connect on LinkedIn**](https://www.linkedin.com/in/zaidshery/)
